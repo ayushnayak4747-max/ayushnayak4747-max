@@ -1,11 +1,5 @@
 ## Hi there 👋
-
-<!--
-**ayushnayak4747-max/ayushnayak4747-max** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’# 👋 Hi, I'm Aayush Nayak
+# 👋 Hi, I'm Aayush Nayak
 
 🎓 BTech Student | 💻 Tech Enthusiast | 🚀 Future Team Lead
 
@@ -45,10 +39,13 @@ My goal is to become a Team Lead at a leading tech company like Google, where I 
 
 ---
 
-## 📫 Connect With Me
 
-* 📧 Email: [your-email@example.com](mailto:your-email@example.com)
-* 💼 LinkedIn: (Add your profile link)
+---
+
+⭐ *“Work hard, stay consistent, and believe in yourself.”*
+
+<!--
+
 
 ---
 
